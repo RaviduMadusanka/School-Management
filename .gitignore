@@ -1,0 +1,16 @@
+# NetBeans build & private files (keep nbproject/project.xml, project.properties, build.xml!)
+build/
+dist/
+nbproject/private/
+*.class
+*.log
+
+# Local database credentials (NEVER commit real passwords)
+db.properties
+config/db.properties
+
+# OS / Backup junk
+.DS_Store
+Thumbs.db
+*.bak
+*.mwb.bak
